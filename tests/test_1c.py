@@ -11,3 +11,7 @@ def test_max_subarray_sum():
     assert max_subarray_sum([5]) == 5
     # Test for all negative numbers
     assert max_subarray_sum([-1, -2, -3, -4]) == -1
+
+
+if __name__ == "__main__":
+    pytest.main()
